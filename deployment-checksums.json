@@ -1,6 +1,6 @@
 {
   "compose.yaml": "2a2d3b6f9435dda9d01f196b0549244d8728bc4ec0f3ebe97d20ba49055b743d",
-  ".devcontainer/devcontainer.json": "f5748e93f4e3c642c90e3b6e4c98fbed7dd78a4ab236a40a56ee1a64bc1288ac",
+  ".devcontainer/devcontainer.json": "e8c7d3e96ad658d8bf280f046d78c365968b259f04bd11e5c5bdaf4113df370e",
   ".env.example": "6aa31a3a7eee9c17b8f6368f78651c5ffd4dd8a89b5dcecb7d9844e1dec304b3",
   "DEPLOYMENT.md": "b64db88fcd25643859dd507f8bc0352ec84569241ef0920b2b7a2af3535f2b19",
   ".gitignore": "99b6eed0fb2fdde0542eadf1cf4e75872a1d78d75f7a3e2d89ab62df8699d1dd",
@@ -16,5 +16,6 @@
   "frontend_files/app.py": "3121a558f099a9e1f7c41a5ff34324251afe1e3ddf4c2940101d4c2bab566585",
   "frontend_files/requirements.txt": "7031f438c4ffa6d00d3a962e8f8449979bb8e523503dde76408e7a9ccd58cb50",
   "frontend_files/Dockerfile": "bd48de72480e4c4701ed78c04a0abcc2e7bcf7e125133000f79c0620ad575e7a",
-  "frontend_files/.dockerignore": "0ee70dff2f567da6ea8ff5bdde3dab4983fb7f4fc60e247961c572648bf5d1cd"
+  "frontend_files/.dockerignore": "0ee70dff2f567da6ea8ff5bdde3dab4983fb7f4fc60e247961c572648bf5d1cd",
+  ".devcontainer/Dockerfile": "ea8994ef1453a1622af33e15004256de541ceee3ae36952426354e5001bc3dbe"
 }
